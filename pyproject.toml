@@ -1,0 +1,72 @@
+[project]
+name = "past-tense-flashcards"
+version = "0.1.0"
+description = "A flashcard application for learning English verb past tenses with spaced repetition"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.104.0",
+    "uvicorn[standard]>=0.24.0",
+    "tinydb>=4.8.0",
+    "pydantic>=2.5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "httpx>=0.25.0",  # Required for FastAPI TestClient
+    "pre-commit>=3.6.0",
+    "black>=24.3.0",
+    "isort>=5.13.0",
+    "flake8>=7.0.0",
+]
+build = [
+    "nuitka>=1.9.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+# Explicitly specify no packages to avoid auto-discovery issues
+# This project has backend/ and frontend/ but they're not meant to be installed
+py-modules = []
+
+[tool.setuptools.packages.find]
+# Exclude frontend and scripts from package discovery
+exclude = ["frontend*", "scripts*", "dist*", "build*"]
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+
+[tool.black]
+line-length = 100
+target-version = ['py312']
+include = '\.pyi?$'
+extend-exclude = '''
+/(
+  # directories
+  \.eggs
+  | \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | build
+  | dist
+)/
+'''
+
+[tool.isort]
+profile = "black"
+line_length = 100
+skip_gitignore = true
+known_first_party = ["backend"]
+
+[tool.flake8]
+max-line-length = 100
+extend-ignore = ["E203", "W503"]
+exclude = [".venv", "build", "dist", "*.egg-info"]

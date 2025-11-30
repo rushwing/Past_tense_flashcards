@@ -1,0 +1,107 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Nuitka build artifacts
+*.build/
+*.dist/
+*.onefile-build/
+backend/build_output/
+backend/static_dist/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Frontend build output
+frontend/dist/
+frontend/.vite/
+
+# Database files (runtime generated)
+verbs_data.json
+
+# Keep config and data files but ignore user modifications
+# !backend/config.json
+# !backend/data/*.json
+
+# Standard JSON files to keep
+!package.json
+!package-lock.json
+!tsconfig.json
+!jsconfig.json
+!**/vite.config.js
+!backend/config.json
+!backend/data/*.json
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Distribution / packaging
+dist/
+build/
+*.spec
+
+# Logs
+*.log
+
+# Temporary files
+*.swp
+*.swo
+*~
+.tmp/
+temp/

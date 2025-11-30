@@ -1,0 +1,43 @@
+{
+  "seed_verbs": {
+    "regular": [
+      {"base": "play", "past": "played"},
+      {"base": "watch", "past": "watched"},
+      {"base": "clean", "past": "cleaned"},
+      {"base": "visit", "past": "visited"},
+      {"base": "cook", "past": "cooked"},
+      {"base": "look", "past": "looked"},
+      {"base": "listen", "past": "listened"},
+      {"base": "wash", "past": "washed"},
+      {"base": "help", "past": "helped"},
+      {"base": "walk", "past": "walked"},
+      {"base": "talk", "past": "talked"},
+      {"base": "jump", "past": "jumped"},
+      {"base": "climb", "past": "climbed"},
+      {"base": "open", "past": "opened"},
+      {"base": "close", "past": "closed"}
+    ],
+    "irregular": [
+      {"base": "am", "past": "was"},
+      {"base": "is", "past": "was"},
+      {"base": "are", "past": "were"},
+      {"base": "do", "past": "did"},
+      {"base": "does", "past": "did"},
+      {"base": "have", "past": "had"},
+      {"base": "has", "past": "had"},
+      {"base": "go", "past": "went"},
+      {"base": "eat", "past": "ate"},
+      {"base": "read", "past": "read"},
+      {"base": "drink", "past": "drank"},
+      {"base": "see", "past": "saw"},
+      {"base": "come", "past": "came"},
+      {"base": "make", "past": "made"},
+      {"base": "take", "past": "took"}
+    ]
+  },
+  "settings": {
+    "auto_import_online": false,
+    "max_words": 500,
+    "difficulty_level": "elementary"
+  }
+}

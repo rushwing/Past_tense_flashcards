@@ -1,0 +1,48 @@
+body {
+  background-color: #f0f9ff; /* 浅蓝背景 */
+  font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  padding: 2rem;
+  max-width: 500px;
+  margin: 50px auto;
+  text-align: center;
+  border: 5px solid #fbbf24; /* 黄色边框 */
+}
+
+.verb-title {
+  font-size: 3rem;
+  color: #3b82f6;
+  margin-bottom: 2rem;
+}
+
+.option-btn {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 15px;
+  border: 3px solid #e5e7eb;
+  background: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.option-btn:hover {
+  background-color: #ecfdf5;
+  border-color: #10b981;
+  transform: scale(1.02);
+}
+
+.feedback {
+  font-size: 1.5rem;
+  margin-top: 20px;
+  font-weight: bold;
+}
+.correct { color: #10b981; }
+.wrong { color: #ef4444; }

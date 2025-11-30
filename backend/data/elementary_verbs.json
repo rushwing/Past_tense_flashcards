@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "source": "Common Core State Standards - Elementary Level",
+    "grade_level": "1-5",
+    "description": "High-frequency verbs for elementary school students",
+    "last_updated": "2025-01-01"
+  },
+  "regular_verbs": [
+    "ask", "answer", "add", "agree",
+    "bake", "brush", "call", "carry", "count", "cry",
+    "dance", "draw", "dress", "dry",
+    "explain", "fill", "fix", "follow",
+    "guess", "greet", "harm", "hurry",
+    "jump", "kick", "kiss", "knock",
+    "laugh", "like", "learn", "live", "love",
+    "march", "move", "mix", "need",
+    "open", "order", "paint", "pass", "plan", "play", "pull", "push",
+    "rain", "reach", "remember", "roll",
+    "sail", "save", "share", "shout", "show", "smile", "snow", "start", "stay", "stop", "study",
+    "talk", "thank", "touch", "turn", "try",
+    "use", "visit", "wait", "walk", "want", "wash", "watch", "water", "work", "worry"
+  ],
+  "note": "Past tense for regular verbs: add -ed (e.g., play → played, study → studied)"
+}
